@@ -3,6 +3,7 @@
 <h6>Send customizable notifications to host's desktop with modified Markdown and HTML syntax</h6>
 </div>
 <br>
+
 ## What is Markdown Notifications(MD-Notifications)?
 
 **MD-Notifications** is a manager for desktop notifications, that receives them via HTTP requests and displays on host's screen. It supports both HTML for complex customization and a custom dialect of Markdown for simplicity.
@@ -36,7 +37,6 @@ _Will be revised on release_
 	- - accepts float: Sets scaling coefficient of the images within the notification.
 	- img_align: (default=left)
 	- - accepts: left, right, center. Aligns every image within the notification.
-<br>
 	- pos: (default=(0.015;-0.015)) TBA
 	- - accepts corners: n/s/w/e/ne/se/sw/nw; or (x;y) object fractional offsets: E.g. (0.5; 0.5) puts upper left corner of a notification window right on the center of a follow object. (-0; -0) acts the same way as se corner putting the right bottom corner of the window in the right bottom corner of the follow object.
 	- sound: (default=snap) TBA
@@ -50,5 +50,6 @@ _Will be revised on release_
 	- theme: (default=your system preference(light/dark)) TBA
 	- - accepts css themes by link or local files: https://....css; or file://path_to_theme; or Theme_name(if it's in your default folder)
 
-##Custom MD syntax:
-> #* TBA
+
+## Custom MD syntax:
+> * TBA
